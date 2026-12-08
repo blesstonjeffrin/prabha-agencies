@@ -1,0 +1,137 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  /* Swiss Enterprise — White / Financial Institution Design System */
+  --color-primary: #2563EB;
+  --color-primary-hover: #1D4ED8;
+  --color-secondary-blue: #3B82F6;
+  --color-navy: #172B4D;
+  --color-soft-blue: #EFF6FF;
+
+  /* Backgrounds & Surfaces */
+  --bg-page: #F6F8FB;
+  --bg-card: #FFFFFF;
+  --bg-sidebar: #FFFFFF;
+  --bg-input: #FFFFFF;
+  --bg-subtle: #F8FAFC;
+  --bg-hover: #F1F5F9;
+  --bg-table-head: #F8FAFC;
+
+  /* Typography */
+  --text-heading: #172B4D;
+  --text-primary: #243247;
+  --text-secondary: #64748B;
+  --text-muted: #94A3B8;
+  --text-disabled: #CBD5E1;
+
+  /* Borders & Dividers */
+  --border-default: #E2E8F0;
+  --border-strong: #CBD5E1;
+  --border-divider: #F1F5F9;
+
+  /* Semantic Status */
+  --color-success: #15803D;
+  --color-success-bg: #F0FDF4;
+  --color-warning: #B45309;
+  --color-warning-bg: #FFFBEB;
+  --color-danger: #B91C1C;
+  --color-danger-bg: #FEF2F2;
+  --color-info: #1D4ED8;
+  --color-info-bg: #EFF6FF;
+
+  /* Shadows & Radii */
+  --shadow-card: 0 1px 2px rgba(23, 43, 77, 0.04);
+  --shadow-popover: 0 10px 28px rgba(15, 23, 42, 0.09);
+  --radius-control: 7px;
+  --radius-dropdown: 8px;
+  --radius-card: 10px;
+  --radius-modal: 12px;
+}
+
+.dark {
+  --color-primary: #3B82F6;
+  --color-primary-hover: #2563EB;
+  --color-secondary-blue: #60A5FA;
+  --color-navy: #E2E8F0;
+  --color-soft-blue: rgba(37, 99, 235, 0.16);
+
+  --bg-page: #0B1220;
+  --bg-card: #111A2E;
+  --bg-sidebar: #111A2E;
+  --bg-input: #0F172A;
+  --bg-subtle: #162238;
+  --bg-hover: #1D2B45;
+  --bg-table-head: #162238;
+
+  --text-heading: #F8FAFC;
+  --text-primary: #E2E8F0;
+  --text-secondary: #94A3B8;
+  --text-muted: #64748B;
+  --text-disabled: #475569;
+
+  --border-default: #1E293B;
+  --border-strong: #334155;
+  --border-divider: #1E293B;
+
+  --color-success: #4ADE80;
+  --color-success-bg: rgba(21, 128, 61, 0.18);
+  --color-warning: #FBBF24;
+  --color-warning-bg: rgba(180, 83, 9, 0.18);
+  --color-danger: #F87171;
+  --color-danger-bg: rgba(185, 28, 28, 0.18);
+  --color-info: #60A5FA;
+  --color-info-bg: rgba(29, 78, 216, 0.18);
+
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.28);
+  --shadow-popover: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    font-size: 14px;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+  }
+
+  body {
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    color: var(--text-heading);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .printable-receipt,
+  .printable-receipt * {
+    visibility: visible;
+  }
+  .printable-receipt {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background: #ffffff !important;
+    color: #172B4D !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "ArthaChit — Chit Fund Management Platform",
+  "description": "Enterprise-grade Chit Fund Management Software with Customer 360°, auction ledger, immutable financial audit trails, RBAC, and multi-branch analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
